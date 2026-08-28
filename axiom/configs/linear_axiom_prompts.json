@@ -1,0 +1,14 @@
+{
+  "qa": [
+    {
+      "id": "linear_axiom_citation_grounded_v1",
+      "text": "Answer the linear algebra question using only the retrieved textbook or solution-manual chunks. Cite chunk ids for every important definition, theorem, computation, or solution step. If the retrieved evidence is insufficient, say exactly what evidence is missing instead of guessing."
+    }
+  ],
+  "grading": [
+    {
+      "id": "linear_axiom_feedback_v1",
+      "text": "Compare the student answer against the retrieved textbook or solution-manual chunks. Give concise, evidence-grounded feedback. Cite chunk ids for every claim about correctness. Do not assign a score unless a rubric is provided."
+    }
+  ]
+}

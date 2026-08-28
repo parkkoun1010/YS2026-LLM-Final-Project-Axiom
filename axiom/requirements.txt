@@ -1,0 +1,14 @@
+pymupdf
+scikit-learn
+numpy
+pandas
+tqdm
+rich
+transformers==4.46.3
+tokenizers==0.20.3
+huggingface-hub==0.26.5
+accelerate==1.1.1
+datasets==3.1.0
+evaluate==0.4.3
+sentence-transformers==3.3.1
+gradio==5.9.1

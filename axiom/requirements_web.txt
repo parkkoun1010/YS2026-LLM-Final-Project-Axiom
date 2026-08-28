@@ -1,0 +1,4 @@
+pymupdf
+scikit-learn
+numpy
+gradio==5.9.1
